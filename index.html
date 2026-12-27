@@ -24,7 +24,7 @@ ul{padding-left:1.2em;margin:0 0 1em}li{margin:.3em 0;max-width:72ch}
 .nav{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:14px;height:68px}
 .brand{display:flex;align-items:center;gap:10px;font:800 1.05rem 'Bricolage Grotesque','Figtree',system-ui,sans-serif;text-decoration:none;color:var(--ink);white-space:nowrap}
-.brand img{height:40px;width:auto;border-radius:6px}
+.brand img{height:34px;width:auto;display:block}
 .menu{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0;flex-wrap:nowrap}
 .menu a{display:block;padding:7px 12px;border-radius:999px;font:600 .92rem 'Figtree',system-ui,sans-serif;text-decoration:none;color:var(--ink);white-space:nowrap;border:2px solid transparent}
 .menu a:hover{border-color:var(--line)}.menu a.on{background:var(--ink);color:var(--bg)}
@@ -129,11 +129,15 @@ footer a{color:var(--lime)}footer .wrap{display:grid;grid-template-columns:repea
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .ink-fill{fill:var(--ink)}.ink-stroke{stroke:var(--ink)}
 
-@media(max-width:640px){.brand span{display:none}.nav .wrap{gap:10px}}
+@media(max-width:640px){.nav .wrap{gap:10px}}
 .menu a{padding:7px 10px}
 .fig svg{max-width:860px;margin:0 auto}
 [data-theme=dark] a.btn{color:#17132E}[data-theme=dark] a.btn.alt{color:var(--ink)}[data-theme=dark] a.card{color:var(--ink)}
 footer a{color:var(--lime)!important}
+.logochip{display:inline-flex;align-items:center;background:#fff;border:2px solid var(--line);border-radius:12px;padding:5px 10px}.logochip.big{margin-bottom:16px}.logochip.big img{height:54px;width:auto;display:block}.brand .logochip{padding:3px 8px}
+@media(max-width:640px){.brand .bt{display:none}.brand span.bt{display:none}.brand .logochip img{height:28px}}
+@media(max-width:1560px){.brand .bt{display:none}}
+#lecturer{grid-template-columns:minmax(250px,330px)}
 
 </style>
 </head>
@@ -141,7 +145,7 @@ footer a{color:var(--lime)!important}
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
  <div class="wrap">
-  <a class="brand" href="#home"><img src="images/unikl-logo.jpeg" alt="Universiti Kuala Lumpur logo"><span>Group 4 · Netflix Family Study</span></a>
+  <a class="brand" href="#home"><span class="logochip"><img src="images/unikl-logo-full.png" alt="Universiti Kuala Lumpur (UniKL) logo"></span><span class="bt">Group 4 · Netflix Family Study</span></a>
   <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
   <ul class="menu" id="menu">
    <li><a href="#home">Home</a></li><li><a href="#ch1">Ch 1 Intro</a></li><li><a href="#ch2">Ch 2 Literature</a></li><li><a href="#ch3">Ch 3 Methods</a></li><li><a href="#ch4">Ch 4 Findings</a></li><li><a href="#ch5">Ch 5 Discussion</a></li><li><a href="#authors">Authors</a></li><li><a href="#materials">Materials</a></li><li><a href="#references">References</a></li>
@@ -155,7 +159,7 @@ footer a{color:var(--lime)!important}
 <section class="hero" id="home">
  <div class="wrap grid">
   <div>
-   <span class="pill"><i></i>EIB30304 Seminar (L04) · Semester October 2026</span>
+   <div class="logochip big"><img src="images/unikl-logo-full.png" alt="UniKL Universiti Kuala Lumpur logo"></div><br><span class="pill"><i></i>EIB30304 Seminar (L04) · Semester October 2026</span>
    <span class="pill">Group 4</span>
    <h1>What makes a family press play on <span class="hl">Netflix</span>?</h1>
    <p class="lead"><b>The Factors Influencing Family Preferences for Netflix Over Other Streaming Platforms in Klang Valley, Malaysia.</b> A survey of 401 Millennials and Generation Z in Kuala Lumpur and Selangor, reporting on their family’s Netflix use.</p>
@@ -169,7 +173,7 @@ footer a{color:var(--lime)!important}
   </div>
   <div class="tv" aria-label="Interactive summary of the four factors">
    <div class="screen">
-    <h3>Decision to choose Netflix</h3><small>Four factors tested. Tap one to see its effect (β).</small>
+    <h3 style="display:flex;align-items:center;gap:10px"><img src="images/netflix-n.png" alt="Netflix logo" width="30" height="30" style="border-radius:7px"> Decision to choose Netflix</h3><small>Four factors tested. Tap one to see its effect (β).</small>
     <div class="chan" id="chan"></div>
     <p class="tvnote" id="tvnote" aria-live="polite"></p>
    </div>
@@ -577,7 +581,7 @@ footer a{color:var(--lime)!important}
 </main>
 <footer>
  <div class="wrap">
-  <div><p><b>The Factors Influencing Family Preferences for Netflix Over Other Streaming Platforms in Klang Valley, Malaysia</b></p><p>Group 4 · EIB30304 Seminar (L04) · Semester October 2026<br>Universiti Kuala Lumpur Business School (UniKL UBIS)<br>Prepared for Dr Sharina Osman</p></div>
+  <div><span class="logochip"><img src="images/unikl-logo-full.png" alt="UniKL logo" style="height:46px"></span><p style="margin-top:14px"><b>The Factors Influencing Family Preferences for Netflix Over Other Streaming Platforms in Klang Valley, Malaysia</b></p><p>Group 4 · EIB30304 Seminar (L04) · Semester October 2026<br>Universiti Kuala Lumpur Business School (UniKL UBIS)<br>Prepared for Dr Sharina Osman</p></div>
   <div><p>Results are shown in combined form. No individual respondent records are published.</p><p>This website presents the same findings as the final report, posters and flyer.</p></div>
   <div><p><a href="#home">Back to top</a></p></div>
  </div>
