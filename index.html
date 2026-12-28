@@ -139,6 +139,12 @@ footer a{color:var(--lime)!important}
 @media(max-width:1560px){.brand .bt{display:none}}
 #lecturer{grid-template-columns:minmax(250px,330px)}
 
+.nflogo{position:absolute;top:-46px;right:-18px;width:150px;height:150px;border-radius:32px;border:2px solid var(--line);box-shadow:var(--sh);transform:rotate(7deg);background:#000;z-index:3}
+.screen h3{padding-right:120px}
+@media(max-width:900px){.hero .grid{padding-top:30px}}
+@media(max-width:560px){.nflogo{width:104px;height:104px;top:-40px;right:-6px;border-radius:24px}.screen h3{padding-right:92px}}
+.screen small{display:block;padding-right:120px}@media(max-width:560px){.screen small{padding-right:92px}}
+
 </style>
 </head>
 <body>
@@ -171,9 +177,9 @@ footer a{color:var(--lime)!important}
    </div>
    <div class="btns"><a class="btn" href="#ch4">See the findings</a><a class="btn alt" href="#ch1">Read from Chapter 1</a><a class="btn pk" href="#materials">Report, posters, flyer</a></div>
   </div>
-  <div class="tv" aria-label="Interactive summary of the four factors">
+  <div class="tv" aria-label="Interactive summary of the four factors"><img class="nflogo" src="netflix-n.png" alt="Netflix logo" width="150" height="150">
    <div class="screen">
-    <h3 style="display:flex;align-items:center;gap:10px"><img src="netflix-n.png" alt="Netflix logo" width="30" height="30" style="border-radius:7px"> Decision to choose Netflix</h3><small>Four factors tested. Tap one to see its effect (β).</small>
+    <h3>Decision to choose Netflix</h3><small>Four factors tested. Tap one to see its effect (β).</small>
     <div class="chan" id="chan"></div>
     <p class="tvnote" id="tvnote" aria-live="polite"></p>
    </div>
